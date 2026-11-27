@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 130" role="img" aria-label="Extensify derretendo">
+  <defs>
+    <mask id="m">
+      <rect width="100" height="130" fill="#fff"/>
+      <g transform="rotate(-17 50 55)">
+        <circle cx="19" cy="60" r="10" fill="#000"/>
+        <path d="M38 58 L50 71 L76 42" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#0B0B0B" mask="url(#m)">
+    <g transform="rotate(-17 50 55)">
+      <rect x="20" y="32" width="62" height="54" rx="9"/>
+      <circle cx="48" cy="25" r="12"/>
+    </g>
+    <!-- gotas escorrendo da base -->
+    <path d="M37 88 Q40 104 41 108 a5 5 0 0 0 10 0 Q52 100 55 84 Z">
+      <animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M37 88 Q40 100 41 104 a5 5 0 0 0 10 0 Q52 96 55 84 Z;M37 88 Q40 110 41 116 a5 5 0 0 0 10 0 Q52 106 55 84 Z;M37 88 Q40 100 41 104 a5 5 0 0 0 10 0 Q52 96 55 84 Z"/>
+    </path>
+    <path d="M66 81 Q68 92 69 95 a4 4 0 0 0 8 0 Q78 88 80 77 Z">
+      <animate attributeName="d" dur="3.1s" repeatCount="indefinite" values="M66 81 Q68 90 69 93 a4 4 0 0 0 8 0 Q78 86 80 77 Z;M66 81 Q68 98 69 102 a4 4 0 0 0 8 0 Q78 93 80 77 Z;M66 81 Q68 90 69 93 a4 4 0 0 0 8 0 Q78 86 80 77 Z"/>
+    </path>
+  </g>
+  <!-- pingo caindo -->
+  <ellipse cx="46" cy="114" rx="3.6" ry="4.6" fill="#0B0B0B">
+    <animate attributeName="cy" dur="2.4s" repeatCount="indefinite" values="114;114;128" keyTimes="0;0.55;1"/>
+    <animate attributeName="opacity" dur="2.4s" repeatCount="indefinite" values="0;0;1;0" keyTimes="0;0.5;0.6;1"/>
+  </ellipse>
+</svg>
